@@ -1,0 +1,55 @@
+---
+/* Galerie photo — grille responsive avec placeholders Unsplash */
+const photos = [
+  {
+    src: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+    alt: "Mobilier et objets déco en boutique",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600&q=80",
+    alt: "Bougies artisanales et parfums d'intérieur",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&q=80",
+    alt: "Vaisselle artisanale en céramique",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=600&q=80",
+    alt: "Vitrine de la boutique",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+    alt: "Coin papeterie et carnets",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=600&q=80",
+    alt: "Accessoires mode et bijoux",
+  },
+];
+---
+
+<section id="galerie" class="py-20 md:py-28 bg-cream">
+  <div class="max-w-6xl mx-auto px-4" data-animate>
+    <!-- Titre -->
+    <div class="text-center mb-14">
+      <p class="text-gold text-sm uppercase tracking-[0.25em] mb-2 font-medium">
+        Ambiance & produits
+      </p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">La boutique</h2>
+    </div>
+
+    <!-- Grille photos -->
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+      {photos.map((photo) => (
+        <div class="overflow-hidden rounded-xl aspect-square">
+          <img
+            src={photo.src}
+            alt={photo.alt}
+            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            loading="lazy"
+          />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

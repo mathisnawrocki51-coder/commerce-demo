@@ -1,0 +1,67 @@
+---
+/* Section collections / univers produits */
+const collections = [
+  {
+    nom: "Décoration",
+    description: "Vases, bougies, cadres et objets déco pour sublimer chaque intérieur avec caractère.",
+    icone: "🕯️",
+  },
+  {
+    nom: "Art de la table",
+    description: "Vaisselle artisanale, nappes en lin et accessoires pour des tables qui inspirent.",
+    icone: "🍽️",
+  },
+  {
+    nom: "Mode & accessoires",
+    description: "Foulards, bijoux et maroquinerie de créateurs français et européens.",
+    icone: "👜",
+  },
+  {
+    nom: "Papeterie",
+    description: "Carnets, cartes postales et stylos d'exception pour les amoureux du papier.",
+    icone: "✉️",
+  },
+  {
+    nom: "Bien-être",
+    description: "Soins naturels, parfums d'intérieur et coffrets cadeaux composés avec soin.",
+    icone: "🌿",
+  },
+  {
+    nom: "Idées cadeaux",
+    description: "Sélection pointue pour offrir avec goût. Emballage cadeau offert en boutique.",
+    icone: "🎁",
+  },
+];
+---
+
+<section id="services" class="py-20 md:py-28 bg-white">
+  <div class="max-w-6xl mx-auto px-4" data-animate>
+    <!-- Titre de section -->
+    <div class="text-center mb-14">
+      <p class="text-gold text-sm uppercase tracking-[0.25em] mb-2 font-medium">
+        Nos univers
+      </p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold">
+        Collections
+      </h2>
+    </div>
+
+    <!-- Grille de cartes -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {collections.map((item) => (
+        <div class="border border-warm rounded-2xl p-6 hover:shadow-lg transition-shadow bg-cream/40">
+          <!-- Icône -->
+          <span class="text-3xl mb-4 block">{item.icone}</span>
+
+          <!-- Nom -->
+          <h3 class="font-serif text-xl font-bold mb-2">{item.nom}</h3>
+
+          <!-- Description -->
+          <p class="text-grey text-sm leading-relaxed">
+            {item.description}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+/* -- Palette couleurs boutique / concept store -- */
+@theme {
+  --color-cream: #FAF8F5;
+  --color-warm: #F0EBE3;
+  --color-gold: #B8860B;
+  --color-gold-dark: #8B6914;
+  --color-charcoal: #1E1E1E;
+  --color-charcoal-light: #3D3D3D;
+  --color-grey: #7D7D7D;
+  --color-blush: #D4A5A5;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
